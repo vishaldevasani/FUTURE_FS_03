@@ -37,10 +37,8 @@ The design uses a **Black + Red/Amber neon** aesthetic, Bebas Neue display typog
 
 ## 🔗 Live Demo
 
-> After deploying to GitHub Pages, replace this with your URL:
-
 ```
-https://yourusername.github.io/titan-fitness-gym
+https://vishaldevasani.github.io/FUTURE_FS_03/
 ```
 
 ---
